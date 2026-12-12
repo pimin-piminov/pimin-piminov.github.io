@@ -964,7 +964,7 @@ time,
 }
 
 .reader-susukawa .chapter p {
-  margin: 0 clamp(26px, 6vw, 64px) 1.5em;
+  margin: 0 clamp(26px, 6vw, 64px) 2em;
   font-size: 18px;
   line-height: 2;
   color: var(--ink);
